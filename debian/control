@@ -1,0 +1,12 @@
+Source: ros-jazzy-rdl-urdfreader
+Section: misc
+Priority: optional
+Maintainer: jordan <jlack1987@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), libtinyxml-dev, ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-clang-format, ros-jazzy-ament-cmake-cppcheck, ros-jazzy-ament-cmake-gtest, ros-jazzy-ament-cmake-lint-cmake, ros-jazzy-ament-cmake-xmllint, ros-jazzy-ament-index-cpp, ros-jazzy-ament-lint, ros-jazzy-rclcpp, ros-jazzy-rdl-dynamics, ros-jazzy-tinyxml-vendor, ros-jazzy-urdf, ros-jazzy-ros-workspace
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-rdl-urdfreader
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libtinyxml-dev, ros-jazzy-rclcpp, ros-jazzy-rdl-dynamics, ros-jazzy-tinyxml-vendor, ros-jazzy-urdf, ros-jazzy-ros-workspace
+Description: The rdl_urdfreader package
