@@ -1,0 +1,12 @@
+Source: ros-jazzy-rdl
+Section: misc
+Priority: optional
+Maintainer: jordan <jlack1987@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), ros-jazzy-ament-cmake, ros-jazzy-ros-workspace
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-rdl
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-rdl-benchmark, ros-jazzy-rdl-dynamics, ros-jazzy-rdl-urdfreader, ros-jazzy-ros-workspace
+Description: The rdl meta-package
