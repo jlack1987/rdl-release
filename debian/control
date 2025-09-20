@@ -1,0 +1,12 @@
+Source: ros-jazzy-rdl-benchmark
+Section: misc
+Priority: optional
+Maintainer: jordan <jlack1987@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), libboost-all-dev, ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-clang-format, ros-jazzy-ament-cmake-cppcheck, ros-jazzy-ament-cmake-gtest, ros-jazzy-ament-cmake-lint-cmake, ros-jazzy-ament-cmake-xmllint, ros-jazzy-ament-lint, ros-jazzy-rdl-dynamics, ros-jazzy-rdl-urdfreader, ros-jazzy-ros-workspace
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-rdl-benchmark
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libboost-all-dev, ros-jazzy-rdl-dynamics, ros-jazzy-rdl-urdfreader, ros-jazzy-ros-workspace
+Description: The rdl_benchmark package
